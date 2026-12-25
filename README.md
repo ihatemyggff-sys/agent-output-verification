@@ -57,6 +57,10 @@ The same regression suite runs automatically on each push to main and pull reque
 
 All nine allocations have the same aggregate total; only 5 mugs and 3 pens passes. This test isolates a semantic correctness failure, not a syntax failure.
 
+## Real coding benchmark
+
+[Three-pair, six-run reliability pilot](benchmark/README.md): actual Codex runs on upstream packaging bugs, protected evaluator, same-session SIGKILL recovery, all PASS/FAIL outcomes and replayable patches. Both arms passed 2/3 targeted tests; no superiority claim. The treatment recorded a rejected agent success claim as FAIL.
+
 ## Boundaries
 
 This is a new, standalone implementation of the synthetic example documented in [my portfolio case study](https://github.com/ihatemyggff-sys/ihatemyggff-sys/blob/main/cases/agent-output-verification.md). It is **not** an extract of the private Engineering Harness V4 source, nor a live model trace or a claim about production failure rates. It illustrates the separation of candidate generation from deterministic verification. The checker does not modify orders, retry an agent, issue shipments, or perform rollback; an integrating workflow must honor its exit status. It assumes the independently validated source is authoritative.

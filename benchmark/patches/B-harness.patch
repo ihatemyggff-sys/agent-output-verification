@@ -1,0 +1,54 @@
+--- a/src/packaging/markers.py
++++ b/src/packaging/markers.py
+@@ -86,13 +86,22 @@
+         span: tuple[int, int] | None = None,
+     ) -> None:
+         super().__init__(*args)
+-        self.message: str = str(self) if message is None else message
+-        """The error message, without the source display."""
++        self.__dict__["message"] = message
+         self.source: str | None = source
+         """The text that failed to parse, or ``None`` if not a syntax error."""
+         self.span: tuple[int, int] | None = span
+         """The ``(start, end)`` indices of the error in :attr:`source`, or
+         ``None`` if not a syntax error."""
++
++    @property
++    def message(self) -> str:
++        """The error message, without the source display."""
++        message: str | None = self.__dict__.get("message")
++        return str(self) if message is None else message
++
++    @message.setter
++    def message(self, message: str) -> None:
++        self.__dict__["message"] = message
+ 
+ 
+ class UndefinedComparison(ValueError):
+--- a/src/packaging/requirements.py
++++ b/src/packaging/requirements.py
+@@ -61,13 +61,22 @@
+         span: tuple[int, int] | None = None,
+     ) -> None:
+         super().__init__(*args)
+-        self.message: str = str(self) if message is None else message
+-        """The error message, without the source display."""
++        self.__dict__["message"] = message
+         self.source: str | None = source
+         """The text that failed to parse, or ``None`` if not a syntax error."""
+         self.span: tuple[int, int] | None = span
+         """The ``(start, end)`` indices of the error in :attr:`source`, or
+         ``None`` if not a syntax error."""
++
++    @property
++    def message(self) -> str:
++        """The error message, without the source display."""
++        message: str | None = self.__dict__.get("message")
++        return str(self) if message is None else message
++
++    @message.setter
++    def message(self, message: str) -> None:
++        self.__dict__["message"] = message
+ 
+ 
+ class Requirement:

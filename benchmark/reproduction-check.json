@@ -1,0 +1,48 @@
+{
+  "scope": "independent replay of public candidate patches using exact archive and protected evaluator, no model requests",
+  "results": [
+    {
+      "pair": "A",
+      "arm": "baseline",
+      "expected": "PASS",
+      "reproduced": true,
+      "exit": 0
+    },
+    {
+      "pair": "A",
+      "arm": "harness",
+      "expected": "PASS",
+      "reproduced": true,
+      "exit": 0
+    },
+    {
+      "pair": "B",
+      "arm": "baseline",
+      "expected": "FAIL",
+      "reproduced": true,
+      "exit": 1
+    },
+    {
+      "pair": "B",
+      "arm": "harness",
+      "expected": "FAIL",
+      "reproduced": true,
+      "exit": 1
+    },
+    {
+      "pair": "C",
+      "arm": "baseline",
+      "expected": "PASS",
+      "reproduced": true,
+      "exit": 0
+    },
+    {
+      "pair": "C",
+      "arm": "harness",
+      "expected": "PASS",
+      "reproduced": true,
+      "exit": 0
+    }
+  ],
+  "checked_utc": "2026-12-25T14:22:05Z"
+}

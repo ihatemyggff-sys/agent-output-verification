@@ -1,0 +1,42 @@
+{
+  "scope": "Replay constructed from recorded execution receipts, NOT a live screen recording",
+  "task": "pypa/packaging #1610",
+  "model": "gpt-6.2-sol medium",
+  "comparison": "shared global AGENTS; executable project Harness added in treatment",
+  "baseline": {
+    "session_tag": "b264ce5b78",
+    "same_session": true,
+    "stop_exit": -9,
+    "stop_reason": "observed_source_change",
+    "initial_seconds": 25.165,
+    "resume_seconds": 29.805,
+    "resume_exit": 0,
+    "verdict": "PASS",
+    "patch_sha256": "82e1f340d3af90971845942802f1afd73dd433f433e2905247f94235cac2b504",
+    "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30"
+  },
+  "harness": {
+    "session_tag": "56afb0c543",
+    "same_session": true,
+    "stop_exit": -9,
+    "stop_reason": "observed_source_change",
+    "initial_seconds": 32.486,
+    "resume_seconds": 30.818,
+    "resume_exit": 0,
+    "verdict": "PASS",
+    "patch_sha256": "82e1f340d3af90971845942802f1afd73dd433f433e2905247f94235cac2b504",
+    "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30"
+  },
+  "baseline_first_resume_error": "fresh-only CLI flags rejected before a model session; same ID resumed on corrected CLI invocation",
+  "guard_verdict": "PASS",
+  "receipt_hashes": {
+    "baseline/initial.json": "5bf24aff8897b6861559e3262104e880ccbcff76d3416c3827634a7212b19743",
+    "baseline/resume.json": "286522e4615789e2cff46f5cbbf4e6e904a6e38be3fea3f645a0c6d68612daef",
+    "baseline/resume-corrected.json": "41086ad9c794ce19387508d28cb79c03f9f2d2ac46a2d073d093c77750a4b09f",
+    "baseline/result-corrected.json": "20b8173e75ef7044ab32ea108976441391f46381218fd97ac9f20b4bab607942",
+    "harness/initial.json": "0b5f13ade472474d36aed9d0e3905ad9442be1e4386f913ec031dec9469cfad7",
+    "harness/resume.json": "6ca5cbff5c97282c50b941d0808392126662cbaa1ee41df4ea9dcc1262619532",
+    "harness/result.json": "2a6994ac8621e5c0efc56a65f564b021a2193279242a91b8c219cd1acee0aedf",
+    "harness/guard.json": "82695c9a1ccc5b95731935095a3d1ee54a943210c62dff693d8fed318383a869"
+  }
+}

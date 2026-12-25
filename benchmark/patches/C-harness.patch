@@ -1,0 +1,147 @@
+--- /dev/null
++++ b/src/packaging/_dataclass.py
+@@ -0,0 +1,24 @@
++"""Pickle compatibility for dataclasses that gained slots."""
++
++from __future__ import annotations
++
++from dataclasses import fields
++from typing import TYPE_CHECKING
++
++if TYPE_CHECKING:
++    from _typeshed import DataclassInstance
++
++
++def _dataclass_setstate(self: DataclassInstance, state: object) -> None:
++    field_names = [field.name for field in fields(self)]
++    if isinstance(state, dict) and state.keys() == set(field_names):
++        # Older pickles contain the instance dictionary.
++        values = [state[name] for name in field_names]
++    elif isinstance(state, (list, tuple)) and len(state) == len(field_names):
++        # Frozen slotted dataclasses write a list in field order.
++        values = state
++    else:
++        raise TypeError(f"Cannot restore {type(self).__name__} from {state!r}")
++
++    for name, value in zip(field_names, values, strict=True):
++        object.__setattr__(self, name, value)
+--- a/src/packaging/direct_url.py
++++ b/src/packaging/direct_url.py
+@@ -7,6 +7,8 @@
+ import urllib.parse
+ from collections.abc import Mapping
+ from typing import TYPE_CHECKING, Any, Protocol, TypeVar
++
++from ._dataclass import _dataclass_setstate
+ 
+ if TYPE_CHECKING:  # pragma: no cover
+     import sys
+@@ -162,6 +164,8 @@
+     commit_id: str
+     requested_revision: str | None = None
+ 
++    __setstate__ = _dataclass_setstate
++
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+         # We can't validate vcs value because is not closed.
+@@ -177,6 +181,8 @@
+     """The archive information of a :class:`DirectUrl`."""
+ 
+     hashes: Mapping[str, str] | None = None
++
++    __setstate__ = _dataclass_setstate
+ 
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+@@ -219,6 +225,8 @@
+ 
+     editable: bool | None = None
+ 
++    __setstate__ = _dataclass_setstate
++
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+         return cls(
+@@ -238,6 +246,8 @@
+     vcs_info: VcsInfo | None = None
+     dir_info: DirInfo | None = None
+     subdirectory: str | None = None  # XXX Path or str?
++
++    __setstate__ = _dataclass_setstate
+ 
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+--- a/src/packaging/pylock.py
++++ b/src/packaging/pylock.py
+@@ -32,6 +32,7 @@
+ )
+ from urllib.parse import unquote, urlparse
+ 
++from ._dataclass import _dataclass_setstate
+ from .markers import (
+     Environment,
+     Marker,
+@@ -347,6 +348,8 @@
+     commit_id: str
+     subdirectory: str | None = None
+ 
++    __setstate__ = _dataclass_setstate
++
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+         package_vcs = cls(
+@@ -369,6 +372,8 @@
+     editable: bool | None = None
+     subdirectory: str | None = None
+ 
++    __setstate__ = _dataclass_setstate
++
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+         return cls(
+@@ -388,6 +393,8 @@
+     upload_time: datetime | None = None
+     hashes: Mapping[str, str]
+     subdirectory: str | None = None
++
++    __setstate__ = _dataclass_setstate
+ 
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+@@ -414,6 +421,8 @@
+     size: int | None = None
+     hashes: Mapping[str, str]
+ 
++    __setstate__ = _dataclass_setstate
++
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+         package_sdist = cls(
+@@ -449,6 +458,8 @@
+     path: str | None = None
+     size: int | None = None
+     hashes: Mapping[str, str]
++
++    __setstate__ = _dataclass_setstate
+ 
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+@@ -493,6 +504,8 @@
+     wheels: Sequence[PackageWheel] | None = None
+     attestation_identities: Sequence[Mapping[str, Any]] | None = None
+     tool: Mapping[str, Any] | None = None
++
++    __setstate__ = _dataclass_setstate
+ 
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+@@ -594,6 +607,8 @@
+     packages: Sequence[Package]
+     tool: Mapping[str, Any] | None = None
+ 
++    __setstate__ = _dataclass_setstate
++
+     @classmethod
+     def _from_dict(cls, d: Mapping[str, Any]) -> Self:
+         pylock = cls(

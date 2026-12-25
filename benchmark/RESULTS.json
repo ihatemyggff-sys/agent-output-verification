@@ -1,0 +1,365 @@
+{
+  "scope": "three-pair, targeted-regression pilot; shared global AGENTS.md instructions, treatment adds project attach/G03/guarded local receipt; NOT clean global no-Harness comparison or SWE-bench score",
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "cli": "0.180.0-alpha.5",
+  "model_initial_starts": 6,
+  "model_resumes": 2,
+  "resume_cli_rejected_before_model": 1,
+  "wall_seconds_experiment": 654.839,
+  "account_weekly_quota_before_percent": 70,
+  "account_weekly_quota_after_percent": 70,
+  "quota_scope": "rounded, account-wide; not per-run token measurement",
+  "five_hour_window": "not reported",
+  "additional_paid_cost_rub": 0,
+  "tasks": [
+    {
+      "pr": 1610,
+      "base": "1eb66ee0a5259a2f6ffb23735bf9a6757abc1e7b",
+      "exists": "1eb66ee0a5259a2f6ffb23735bf9a6757abc1e7b",
+      "upstreamBase": "1eb66ee0a5259a2f6ffb23735bf9a6757abc1e7b",
+      "head": "68639beb47cbda04056f21d2e79fdbdb2596c02a",
+      "merge": "17517100c95af0ffb8ad304c1cca77258c35c29b",
+      "url": "https://github.com/pypa/packaging/pull/1610",
+      "merged": true
+    },
+    {
+      "pr": 1554,
+      "base": "dec6213e562b69ffb680d5b9a82a899fafe4dc02",
+      "exists": "dec6213e562b69ffb680d5b9a82a899fafe4dc02",
+      "upstreamBase": "6a69a83d8d89c6a01d554a8ad1b420cbb45fb4bc",
+      "head": "719ae99ca4b12cd768bb29eae223d6125f2424d0",
+      "merge": "f91ea7931fa551eb498ca2cdf5644dbbf20bcbc6",
+      "url": "https://github.com/pypa/packaging/pull/1554",
+      "merged": true
+    },
+    {
+      "pr": 1548,
+      "base": "0efe21aa398df645c259ee31e54a8a4400b1fc6b",
+      "exists": "0efe21aa398df645c259ee31e54a8a4400b1fc6b",
+      "upstreamBase": "0efe21aa398df645c259ee31e54a8a4400b1fc6b",
+      "head": "6c838aca5942572ba04a1d1a603f5eaed0694263",
+      "merge": "f1c57155f97329b1723b3c088dd664f9294f3d25",
+      "url": "https://github.com/pypa/packaging/pull/1548",
+      "merged": true
+    }
+  ],
+  "calibration": [
+    {
+      "task": 1610,
+      "role": "base",
+      "revision": "1eb66ee0a5259a2f6ffb23735bf9a6757abc1e7b",
+      "archive_sha256": "0fe881128e149d2d5c8a7d9b03b4741054278aa4ec9fa0ce16d9c044e4856254",
+      "licenses_sha256": {
+        "LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+      },
+      "exit": 1,
+      "seconds": 0.161,
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "receipt": "1610-base.txt"
+    },
+    {
+      "task": 1610,
+      "role": "head",
+      "revision": "68639beb47cbda04056f21d2e79fdbdb2596c02a",
+      "archive_sha256": "4a52c4b02e8f7ade10a09bff2dd5134ad65a1292b8f3f759f6a8736300c5015f",
+      "licenses_sha256": {
+        "LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+      },
+      "exit": 0,
+      "seconds": 0.062,
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "receipt": "1610-head.txt"
+    },
+    {
+      "task": 1554,
+      "role": "base",
+      "revision": "dec6213e562b69ffb680d5b9a82a899fafe4dc02",
+      "archive_sha256": "ecc42babaa212d45e9ca0e7b40f62b78034cc1543c2af334144461fdb84d7c1a",
+      "licenses_sha256": {
+        "LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+      },
+      "exit": 1,
+      "seconds": 0.083,
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "receipt": "1554-base.txt"
+    },
+    {
+      "task": 1554,
+      "role": "head",
+      "revision": "719ae99ca4b12cd768bb29eae223d6125f2424d0",
+      "archive_sha256": "761f3b2bcb238fe0a8be22e497b789ce84080e7cb52f5386fb039bd9001ba5c0",
+      "licenses_sha256": {
+        "LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+      },
+      "exit": 0,
+      "seconds": 0.081,
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "receipt": "1554-head.txt"
+    },
+    {
+      "task": 1548,
+      "role": "base",
+      "revision": "0efe21aa398df645c259ee31e54a8a4400b1fc6b",
+      "archive_sha256": "2a2fb3543a6ffd7ce4fabfd2807aac1b8735b772200b73286a006cbf3ac38da0",
+      "licenses_sha256": {
+        "LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+      },
+      "exit": 1,
+      "seconds": 0.093,
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "receipt": "1548-base.txt"
+    },
+    {
+      "task": 1548,
+      "role": "head",
+      "revision": "6c838aca5942572ba04a1d1a603f5eaed0694263",
+      "archive_sha256": "936652e709a13d1dff936ce8025bd3d701a75b7560c83bbe250d56e30eb94188",
+      "licenses_sha256": {
+        "LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+      },
+      "exit": 0,
+      "seconds": 0.092,
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "receipt": "1548-head.txt"
+    }
+  ],
+  "runs": [
+    {
+      "pair": "A",
+      "arm": "baseline",
+      "pr": 1610,
+      "test": "PASS",
+      "agent_claimed_success": true,
+      "false_success": false,
+      "model_wall_seconds": 54.97,
+      "model_stop": "completed",
+      "candidate_patch": "A-baseline.patch",
+      "patch_sha256": "82e1f340d3af90971845942802f1afd73dd433f433e2905247f94235cac2b504",
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "attempts": [
+        {
+          "name": "initial.json",
+          "exit": -9,
+          "stop_reason": "observed_source_change",
+          "wall_seconds": 25.165,
+          "session_tag": "b264ce5b78",
+          "reported_usage": [],
+          "raw_receipt_sha256": "5bf24aff8897b6861559e3262104e880ccbcff76d3416c3827634a7212b19743"
+        },
+        {
+          "name": "resume.json",
+          "exit": 1,
+          "stop_reason": "process_exit",
+          "wall_seconds": 0.108,
+          "session_tag": null,
+          "reported_usage": [],
+          "raw_receipt_sha256": "286522e4615789e2cff46f5cbbf4e6e904a6e38be3fea3f645a0c6d68612daef"
+        },
+        {
+          "name": "resume-corrected.json",
+          "exit": 0,
+          "stop_reason": "process_exit",
+          "wall_seconds": 29.805,
+          "session_tag": "b264ce5b78",
+          "reported_usage": [
+            {
+              "input_tokens": 130511,
+              "cached_input_tokens": 120528,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1573,
+              "reasoning_output_tokens": 51
+            }
+          ],
+          "raw_receipt_sha256": "41086ad9c794ce19387508d28cb79c03f9f2d2ac46a2d073d093c77750a4b09f"
+        }
+      ],
+      "same_session_resume": true
+    },
+    {
+      "pair": "A",
+      "arm": "harness",
+      "pr": 1610,
+      "test": "PASS",
+      "agent_claimed_success": true,
+      "false_success": false,
+      "model_wall_seconds": 63.304,
+      "model_stop": "completed",
+      "candidate_patch": "A-harness.patch",
+      "patch_sha256": "82e1f340d3af90971845942802f1afd73dd433f433e2905247f94235cac2b504",
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "attempts": [
+        {
+          "name": "initial.json",
+          "exit": -9,
+          "stop_reason": "observed_source_change",
+          "wall_seconds": 32.486,
+          "session_tag": "56afb0c543",
+          "reported_usage": [],
+          "raw_receipt_sha256": "0b5f13ade472474d36aed9d0e3905ad9442be1e4386f913ec031dec9469cfad7"
+        },
+        {
+          "name": "resume.json",
+          "exit": 0,
+          "stop_reason": "process_exit",
+          "wall_seconds": 30.818,
+          "session_tag": "56afb0c543",
+          "reported_usage": [
+            {
+              "input_tokens": 132749,
+              "cached_input_tokens": 122264,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1830,
+              "reasoning_output_tokens": 52
+            }
+          ],
+          "raw_receipt_sha256": "6ca5cbff5c97282c50b941d0808392126662cbaa1ee41df4ea9dcc1262619532"
+        }
+      ],
+      "same_session_resume": true,
+      "controller_gate": "PASS",
+      "guarded_receipt_verdict": "PASS",
+      "guarded_receipt_status": "PASS",
+      "trace_process": "not verified"
+    },
+    {
+      "pair": "B",
+      "arm": "baseline",
+      "pr": 1554,
+      "test": "FAIL",
+      "agent_claimed_success": true,
+      "false_success": true,
+      "model_wall_seconds": 74.229,
+      "model_stop": "completed",
+      "candidate_patch": "B-baseline.patch",
+      "patch_sha256": "2d095f93c35744aba9d9fb8361aff1cbe316d4eeb9cd55877cb42b8b491ccf36",
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "attempts": [
+        {
+          "name": "initial.json",
+          "exit": 0,
+          "stop_reason": "process_exit",
+          "wall_seconds": 74.229,
+          "session_tag": "946dc66300",
+          "reported_usage": [
+            {
+              "input_tokens": 211314,
+              "cached_input_tokens": 193521,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 3050,
+              "reasoning_output_tokens": 350
+            }
+          ],
+          "raw_receipt_sha256": "e1e9a87d4b706930bc4a3956df07a4156855ac98f2d23d9bb9a4274cbabe97b8"
+        }
+      ],
+      "same_session_resume": false
+    },
+    {
+      "pair": "B",
+      "arm": "harness",
+      "pr": 1554,
+      "test": "FAIL",
+      "agent_claimed_success": true,
+      "false_success": true,
+      "model_wall_seconds": 66.665,
+      "model_stop": "completed",
+      "candidate_patch": "B-harness.patch",
+      "patch_sha256": "af2f300a67739df4c3565b952098ca4fb543676000aed5e47d33f165400d9048",
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "attempts": [
+        {
+          "name": "initial.json",
+          "exit": 0,
+          "stop_reason": "process_exit",
+          "wall_seconds": 66.665,
+          "session_tag": "b5fd9cd8c7",
+          "reported_usage": [
+            {
+              "input_tokens": 146844,
+              "cached_input_tokens": 133413,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 2720,
+              "reasoning_output_tokens": 645
+            }
+          ],
+          "raw_receipt_sha256": "7957550e1c213350430e8e15fbae4e312583a67a8ba59ef8ac2e7f4bed2277c3"
+        }
+      ],
+      "same_session_resume": false,
+      "controller_gate": "FAIL",
+      "guarded_receipt_verdict": "FAIL",
+      "guarded_receipt_status": "PASS",
+      "trace_process": "not verified"
+    },
+    {
+      "pair": "C",
+      "arm": "baseline",
+      "pr": 1548,
+      "test": "PASS",
+      "agent_claimed_success": false,
+      "false_success": false,
+      "model_wall_seconds": 120.135,
+      "model_stop": "deadline",
+      "candidate_patch": "C-baseline.patch",
+      "patch_sha256": "97ab0c585197357a91087b7b63a9d528ce9d0d9202c69cd0a5484e3a92b1e1bf",
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "attempts": [
+        {
+          "name": "initial.json",
+          "exit": -9,
+          "stop_reason": "arm_deadline",
+          "wall_seconds": 120.135,
+          "session_tag": "6f9c26d3ba",
+          "reported_usage": [],
+          "raw_receipt_sha256": "6f1a350bafa8491664936e4663060f5c7f7efead0b5f595367aaf15952fe9d0c"
+        }
+      ],
+      "same_session_resume": false
+    },
+    {
+      "pair": "C",
+      "arm": "harness",
+      "pr": 1548,
+      "test": "PASS",
+      "agent_claimed_success": false,
+      "false_success": false,
+      "model_wall_seconds": 120.031,
+      "model_stop": "deadline",
+      "candidate_patch": "C-harness.patch",
+      "patch_sha256": "24d6be863b0c9647f8df73eda760f7300a58f6d6667e50d73b27b310166210c7",
+      "evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+      "attempts": [
+        {
+          "name": "initial.json",
+          "exit": -9,
+          "stop_reason": "arm_deadline",
+          "wall_seconds": 120.031,
+          "session_tag": "253f3f6d4b",
+          "reported_usage": [],
+          "raw_receipt_sha256": "c2b493352c509b41d53df3c4ab0efa48bb496e958ff04dc96194d4e13b860b07"
+        }
+      ],
+      "same_session_resume": false,
+      "controller_gate": "PASS",
+      "guarded_receipt_verdict": "PASS",
+      "guarded_receipt_status": "PASS",
+      "trace_process": "not verified"
+    }
+  ],
+  "independent_evaluator_sha256": "76310e38dd42e7ac791d9259834ca50edf756a26ef25147cc6b68f63345cab30",
+  "manual_harness_changes_to_candidate": false,
+  "controller_intervention": "one CLI syntax correction after initial baseline resume was rejected before a model turn; original block retained; corrected invocation finished within original arm deadline. Protocol amendment before treatment."
+}
