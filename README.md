@@ -1,5 +1,7 @@
 # Agent Output Verification
 
+[![Verification](https://github.com/ihatemyggff-sys/agent-output-verification/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ihatemyggff-sys/agent-output-verification/actions/workflows/verify.yml)
+
 **A runnable, dependency-free reference implementation of a deterministic quality gate.**
 
 An agent proposes a packing summary. Its JSON is valid and the aggregate quantity is correct, but it silently swaps one mug for one pen. A total-only check accepts the proposal; this verifier rejects it before any downstream action.
@@ -44,6 +46,10 @@ Candidate report JSON ──> validate report ──> exact comparison
 ### Input contract
 
 Source: an object with `lines`, an array of objects with exactly `id`, `sku`, `quantity` and `status` (confirmed/cancelled). IDs must be unique; multiple confirmed lines of the same SKU are summed. Report: an object containing `items` (SKU to positive integer quantity; zero quantities omitted) and `total` (nonnegative integer). Unknown fields, malformed JSON and duplicate keys are invalid.
+
+## Continuous verification
+
+The same regression suite runs automatically on each push to main and pull request. The [first clean GitHub Actions run](https://github.com/ihatemyggff-sys/agent-output-verification/actions/runs/51789365673) passed all 11 test methods on Ubuntu / Python 3.14.4. The badge reports the workflow's live status; no API keys or paid runners are required.
 
 ## What was tested
 
