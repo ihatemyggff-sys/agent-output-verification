@@ -1,0 +1,8 @@
+{
+  "lines": [
+    {"id": "L1", "sku": "mug", "quantity": 2, "status": "confirmed"},
+    {"id": "L2", "sku": "mug", "quantity": 3, "status": "confirmed"},
+    {"id": "L3", "sku": "pen", "quantity": 3, "status": "confirmed"},
+    {"id": "L4", "sku": "bag", "quantity": 4, "status": "cancelled"}
+  ]
+}
