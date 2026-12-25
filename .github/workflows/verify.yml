@@ -25,3 +25,5 @@ jobs:
         run: python3 --version
       - name: Run deterministic regression suite
         run: python3 -B -m unittest discover -s tests -v
+      - name: Run extracted Harness V4 guard regression suite
+        run: cd harness-guard && python3 -B checks/test_guard.py

@@ -1,0 +1,26 @@
+{
+  "source": "Engineering Harness V4 local project snapshot",
+  "scope": "Three unchanged source/test files and one minimal extraction; no installation, provider integration or private project data.",
+  "files": {
+    "project/guard.py": {
+      "source_sha256": "14835a2375fc818bbdc07342f988f214c5b51fe99ee31d57056fbb8c3afe0fee",
+      "published_sha256": "14835a2375fc818bbdc07342f988f214c5b51fe99ee31d57056fbb8c3afe0fee",
+      "byte_identical": true
+    },
+    "project/observe.py": {
+      "source_sha256": "49667d84a95e93cd237b6f981c1be7df76b3a368d3f3ec5225abf53cde012908",
+      "published_sha256": "49667d84a95e93cd237b6f981c1be7df76b3a368d3f3ec5225abf53cde012908",
+      "byte_identical": true
+    },
+    "checks/test_guard.py": {
+      "source_sha256": "5755e47eb9d59c337a813cd0455ca73395f43552183083d55c9ec1b4886e3585",
+      "published_sha256": "5755e47eb9d59c337a813cd0455ca73395f43552183083d55c9ec1b4886e3585",
+      "byte_identical": true
+    },
+    "project/trace.py": {
+      "source_sha256": "3d2662eff71ac100a9107a072798422d770c3c5791562d6cbd9715197996baba",
+      "published_sha256": "fcff39d1706d19e5761286e866336b1d9edf9109711838442671d42ea4bfefac",
+      "byte_identical": false
+    }
+  }
+}

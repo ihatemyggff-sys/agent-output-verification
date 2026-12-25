@@ -2,7 +2,12 @@
 
 [![Verification](https://github.com/ihatemyggff-sys/agent-output-verification/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ihatemyggff-sys/agent-output-verification/actions/workflows/verify.yml)
 
-**A runnable, dependency-free reference implementation of a deterministic quality gate.**
+**Two runnable components for controlled AI-assisted execution.**
+
+[**Start with the actual Harness V4 execution guard →**](harness-guard)  
+Extracted source: host-owned authorization, strict tool-response validation, durable operation reservations, independent effect checks and recovery. Nine original local tests passed, including abrupt process exit, concurrency, malformed replies and revoked permissions. [Run it yourself](harness-guard#run-it).
+
+The small standalone verifier below illustrates a different, deterministic quality-gate failure.
 
 An agent proposes a packing summary. Its JSON is valid and the aggregate quantity is correct, but it silently swaps one mug for one pen. A total-only check accepts the proposal; this verifier rejects it before any downstream action.
 
@@ -63,6 +68,6 @@ All nine allocations have the same aggregate total; only 5 mugs and 3 pens passe
 
 ## Boundaries
 
-This is a new, standalone implementation of the synthetic example documented in [my portfolio case study](https://github.com/ihatemyggff-sys/ihatemyggff-sys/blob/main/cases/agent-output-verification.md). It is **not** an extract of the private Engineering Harness V4 source, nor a live model trace or a claim about production failure rates. It illustrates the separation of candidate generation from deterministic verification. The checker does not modify orders, retry an agent, issue shipments, or perform rollback; an integrating workflow must honor its exit status. It assumes the independently validated source is authoritative.
+The order-report verifier is a new, standalone implementation of the synthetic example documented in [my portfolio case study](https://github.com/ihatemyggff-sys/ihatemyggff-sys/blob/main/cases/agent-output-verification.md). That verifier is **not** an extract of the private Engineering Harness V4 source, nor a live model trace or a claim about production failure rates. It illustrates the separation of candidate generation from deterministic verification. The checker does not modify orders, retry an agent, issue shipments, or perform rollback; an integrating workflow must honor its exit status. It assumes the independently validated source is authoritative.
 
 Built with AI assistance; scoped and verified against the example and regression tests.
